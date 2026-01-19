@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import Icon from './components/Icon';
-import Home from './components/Home';
+import Home from './components/home/Home';
 import Events from './components/Events';
 import Stats from './components/Stats';
 import Settings from './components/Settings';
