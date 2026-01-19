@@ -22,9 +22,11 @@ const Home: React.FC<HomeProps> = ({
     
       {/* System Status Card */} 
       <div className="bg-slate-800 rounded-2xl p-6 shadow-lg border border-slate-700 relative overflow-hidden group">
-        {/* 系統狀態容器：包含深色背景、圓角、陰影與邊框 */}
+      {/* 系統卡片外框：深色背景、圓角、陰影、細邊框，並限制子元素不超出邊界 */}
         <div className="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity duration-500">
+        {/* 背景裝飾容器(盾牌圖)：定位於右上角，設定初始透明度與懸停時的淡入動畫 */}
           <Icon name="shield" size={120} className="text-cyan-400" />
+          {/* 裝飾圖示：使用盾牌造型、設定大尺寸並套用青色主題色 */}
         </div>
 
         <div className="flex justify-between items-start mb-4 relative z-10">
